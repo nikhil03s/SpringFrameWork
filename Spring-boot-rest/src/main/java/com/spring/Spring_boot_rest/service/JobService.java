@@ -24,4 +24,19 @@ public class JobService {
 	{
 		return repo.getAllJobs();
 	}
+
+	public JobPost getJob(int postId) {
+		// TODO Auto-generated method stub
+		return repo.getJob(postId);
+	}
+
+	public void updatejob(JobPost jobPost) {
+		// TODO Auto-generated method stub
+		repo.update(jobPost);
+	}
+
+	public void deletejob(int id) {
+		// TODO Auto-generated method stub
+		repo.delete(id);
+	}
 }

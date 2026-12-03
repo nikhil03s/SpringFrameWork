@@ -31,4 +31,33 @@ public class JobRepo {
 		jobs.add(jobPost);
 		System.out.println(jobs);
 	}
+
+	public JobPost getJob(int postId) {
+		// TODO Auto-generated method stub
+		for(JobPost job:jobs)
+		{
+			if(postId==job.getPostId())
+				return job;
+		}
+		return null;
+	}
+
+	public void update(JobPost jobPost) {
+		// TODO Auto-generated method stub
+		for(JobPost job:jobs)
+		{
+			if(jobPost.getPostId()==job.getPostId())
+				job.setPostProfile(jobPost.getPostProfile());
+				job.setPostDesc(jobPost.getPostDesc());
+		}
+	}
+
+	public void delete(int id) {
+		// TODO Auto-generated method stub
+		for(JobPost job:jobs)
+		{
+			if(id==job.getPostId())
+				jobs.remove(job);
+		}
+	}
 }
