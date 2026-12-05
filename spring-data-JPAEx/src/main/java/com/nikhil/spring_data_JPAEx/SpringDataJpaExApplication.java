@@ -1,5 +1,7 @@
 package com.nikhil.spring_data_JPAEx;
 
+import java.util.Optional;
+
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.ApplicationContext;
@@ -19,8 +21,17 @@ public class SpringDataJpaExApplication {
 		s1.setRollNo(101);
 		s1.setName("Nikhil");
 		s1.setMarks(100);
+		Student s2=context.getBean(Student.class);
+		s2.setRollNo(102);
+		s2.setName("Nikhil SHirke");
+		s2.setMarks(80);
 		
-		repo.save(s1);
+		//repo.save(s2);
+//		Optional<Student> s=repo.findById(101);
+//		
+//		System.out.println(s.orElse(new Student()));
+		
+		System.out.println( repo.findByName("Nikhil"));
 	}
 
 }
