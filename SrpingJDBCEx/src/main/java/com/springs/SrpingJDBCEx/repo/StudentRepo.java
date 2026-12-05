@@ -35,7 +35,6 @@ public class StudentRepo {
 	
 		String sql="insert into student(rollno,name,marks) values (?,?,?)";
      int row	=	jdbc.update(sql,student.getRollNo(),student.getName(),student.getMarks());
-		
 		System.out.println(row+"Effected  Saved");
 	}
 
